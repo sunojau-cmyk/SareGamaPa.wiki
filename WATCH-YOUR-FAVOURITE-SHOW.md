@@ -4,4 +4,4 @@ Welcome to the SareGamaPa wiki!
 <img width="300" height="300" alt="Score Meter 300pxl_00000" src="https://github.com/user-attachments/assets/988ba773-0c61-4f99-8de1-58a2047b5a0f" />
 
 
-[WATCH NOW]](https://youtu.be/wtDvvXZSmvg?si=17G4YaPzuYtrveUv)
+[WATCH NOW](https://youtu.be/wtDvvXZSmvg?si=17G4YaPzuYtrveUv)
